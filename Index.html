@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Login</title>
+  </head>
+  <body>
+    <div class="container" id="container">
+      <div class="forms-container">
+        <div class="signin-signup">
+
+         
+          <form action="#" class="sign-in-form view active" id="view-signin" autocomplete="on">
+            <h2 class="title">Iniciar Sesion</h2>
+
+            <div class="input-field no-icon">
+              <input type="text" placeholder="Usuario" name="signin-username" autocomplete="username" />
+            </div>
+            <div class="input-field no-icon">
+              <input type="password" placeholder="Contraseña" name="signin-password" autocomplete="current-password" />
+            </div>
+
+            <input type="submit" value="Login" class="btn solid" />
+
+            <p style="margin-top:12px;">
+              <button type="button" class="link" data-go="recover">¿Olvidaste tu contraseña?</button>
+              &nbsp;|&nbsp;
+              <button type="button" class="link" data-go="update">Actualizar contraseña</button>
+            </p>
+
+            
+            <div class="social-media">
+         
+              <a href="https://facebook.com/" target="_blank" rel="noopener" class="social-icon" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.52 17.52 2 12 2S2 6.52 2 12.06c0 5.01 3.66 9.16 8.44 9.94v-7.03H7.9v-2.9h2.54V9.41c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.78 8.44-4.93 8.44-9.94z"/></svg>
+              </a>
+          
+              <a href="https://instagram.com/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.51 5.51 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zM17.8 6.2a1 1 0 1 1-1.6 1.2 1 1 0 0 1 1.6-1.2z"/></svg>
+              </a>
+         
+              <a href="https://github.com/Aaronssj27" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.42c.58.11.8-.25.8-.56v-2c-3.26.71-3.95-1.4-3.95-1.4-.53-1.36-1.3-1.72-1.3-1.72-1.06-.73.08-.72.08-.72 1.18.08 1.8 1.22 1.8 1.22 1.04 1.79 2.72 1.27 3.38.97.11-.76.41-1.27.74-1.56-2.6-.3-5.34-1.3-5.34-5.77 0-1.27.46-2.31 1.22-3.12-.12-.3-.53-1.52.12-3.16 0 0 1-.32 3.3 1.19a11.37 11.37 0 0 1 6 0c2.29-1.51 3.29-1.19 3.29-1.19.65 1.64.24 2.86.12 3.16.76.81 1.22 1.85 1.22 3.12 0 4.48-2.75 5.47-5.36 5.76.42.36.79 1.07.79 2.16v3.2c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+              </a>
+            </div>
+          </form>
+
+        
+          <form action="#" class="sign-up-form view" id="view-signup" autocomplete="on">
+            <h2 class="title">Registrate</h2>
+
+            <div class="input-field no-icon">
+              <input type="text" placeholder="Usuario" name="signup-username" autocomplete="usuario" />
+            </div>
+            <div class="input-field no-icon">
+              <input type="correo" placeholder="Correo" name="signup-email" autocomplete="correo" />
+            </div>
+            <div class="input-field no-icon">
+              <input type="password" placeholder="Contraseña" name="signup-password" autocomplete="new-password" />
+            </div>
+
+            <input type="submit" class="btn" value="Registrarme" />
+
+            <p style="margin-top:12px;">
+              <button type="button" class="link" data-go="signin">¿Ya tienes cuenta? Inicia sesión</button>
+            </p>
+          </form>
+
+          
+          <form action="#" class="view" id="view-recover">
+            <h2 class="title">Recuperar contraseña</h2>
+            <p class="social-text">Ingresa tu correo para enviarte un enlace o código.</p>
+
+            <div class="input-field no-icon">
+              <input type="email" placeholder="Email" name="recover-email" autocomplete="email" />
+            </div>
+
+            <input type="submit" class="btn" value="Enviar enlace" />
+
+            <p style="margin-top:12px;">
+              <button type="button" class="link" data-go="update">Ya tengo un código</button>
+              &nbsp;|&nbsp;
+              <button type="button" class="link" data-go="signin">Volver</button>
+            </p>
+          </form>
+
+         
+          <form action="#" class="view" id="view-update" autocomplete="off">
+            <h2 class="title">Actualizar contraseña</h2>
+
+            <div class="input-field no-icon">
+              <input type="text" placeholder="Código de verificación" name="update-code" />
+            </div>
+            <div class="input-field no-icon">
+              <input type="password" placeholder="Nueva contraseña" name="update-pass1" autocomplete="new-password" />
+            </div>
+            <div class="input-field no-icon">
+              <input type="password" placeholder="Confirmar contraseña" name="update-pass2" autocomplete="new-password" />
+            </div>
+
+            <input type="submit" class="btn" value="Actualizar" />
+
+            <p style="margin-top:12px;">
+              <button type="button" class="link" data-go="signin">Volver a iniciar sesión</button>
+            </p>
+          </form>
+
+        </div>
+      </div>
+
+     
+      <div class="panels-container">
+        <div class="panel left-panel">
+          <div class="content">
+            <h3>¿Nuevo por aquí?</h3>
+            <p>Bienvenido/a. Crea tu cuenta para empezar.</p>
+            <button class="btn transparent" id="sign-up-btn" data-go="signup">Registrate</button>
+          </div>
+        </div>
+
+        <div class="panel right-panel">
+          <div class="content">
+            <h3>¿Ya eres parte?</h3>
+            <p>Inicia sesión y continúa donde te quedaste.</p>
+            <button class="btn transparent" id="sign-in-btn" data-go="signin">Inicia sesion</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
